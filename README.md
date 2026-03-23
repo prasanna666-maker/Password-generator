@@ -1,2 +1,10 @@
 # Password-generator
 Simple beginner password generator 
+import random
+import string
+
+length = 8
+characters = string.ascii_letters + string.digits
+password = ''.join(random.choice(characters) for i in range(length))
+
+print("Generated Password:", password)
